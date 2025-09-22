@@ -1,0 +1,25 @@
+#EXTM3U
+
+########## PORTUGAL ##########
+
+#EXTINF:-1 tvg-id="RTPAfrica.pt" tvg-logo="https://www.rtp.pt/wportal/imagens/rtp.png" group-title="Portugal", RTP África
+https://streaming-live.rtp.pt/liverepeater/rtpafrica.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RTPMadeira.pt" tvg-logo="https://www.rtp.pt/wportal/imagens/rtp.png" group-title="Portugal", RTP Madeira
+https://streaming-live.rtp.pt/liverepeater/rtpmadeira.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RTPAcores.pt" tvg-logo="https://www.rtp.pt/wportal/imagens/rtp.png" group-title="Portugal", RTP Açores
+https://streaming-live.rtp.pt/liverepeater/rtpacores.smil/playlist.m3u8
+
+########## BRASIL ##########
+
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/TV_Brasil_logo_2019.png" group-title="Brasil", TV Brasil
+https://ebc-1-br.sambavideos.sambatech.com/liveevent/tvbrasil.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/Record_News_logo_2019.png" group-title="Brasil", Record News
+https://playplusnews-lh.akamaihd.net/i/pp_nws@377849/master.m3u8
+
+########## INTERNACIONAL ##########
+
+#EXTINF:-1 tvg-id="DW.pt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/08/Deutsche_Welle_logo_2012.svg" group-title="Internacional", DW (Português África)
+https://dwamdstream105.akamaized.net/hls/live/2015532/dwstream105/index.m3u8
